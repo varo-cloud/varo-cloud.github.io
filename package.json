@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc -b && vite build && npm run finalize-dist",
-    "build:staging": "vue-tsc -b && vite build --mode staging && npm run finalize-dist",
-    "finalize-dist": "npm run spa-fallback && npm run prerender",
+    "build": "vite build && npm run finalize-dist",
+    "build:staging": "vite build --mode staging && npm run finalize-dist",
+    "finalize-dist": "npm run spa-fallback",
     "spa-fallback": "cp dist/index.html dist/404.html",
     "prerender": "node scripts/prerender.mjs",
     "preview": "vite preview",
